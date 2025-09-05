@@ -9,3 +9,17 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+.btn-size{
+    width: 50px;
+    height: 50px;
+}
+
+.line-light{
+    height:80px;
+    width: 20px;
+}
+
+.iluminate{
+    box-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px rgb(0, 255, 255);
+}
